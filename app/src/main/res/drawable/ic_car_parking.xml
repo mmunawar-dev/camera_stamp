@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="168dp" android:height="150dp"
+    android:viewportWidth="168" android:viewportHeight="150">
+
+    <path
+        android:pathData="M82,4a66,66 0,1 1,0 132,66 66,0 0,1 0,-132z"
+        android:fillColor="#1AFFFFFF" />
+    <path
+        android:pathData="M82,12a58,58 0,1 1,0 116,58 58,0 0,1 0,-116z"
+        android:strokeColor="#2EFFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- road -->
+    <path
+        android:pathData="M16,112h136a4.5,4.5 0,0 1,0 9h-136a4.5,4.5 0,0 1,0 -9z"
+        android:fillColor="#26FFFFFF" />
+    <path
+        android:pathData="M30,115.6h14M58,115.6h14M86,115.6h14M114,115.6h14"
+        android:strokeColor="#8CFFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+
+    <group android:pivotX="0" android:pivotY="0">
+        <!-- shadow -->
+        <path
+            android:pathData="M26,110a52,5 0,1 1,104 0a52,5 0,1 1,-104 0z"
+            android:fillColor="#330E3524" />
+        <!-- body -->
+        <path
+            android:pathData="M26,96c0,-10 6,-14 14,-15.6L56,69.5c3.8,-2.6 8,-3.9 12.6,-3.9H92c4.6,0 8.6,1.1 12.2,3.2l11.4,6.9c8,1.3 12.4,5 12.4,12.4v3.6c0,3 -2.2,5 -5.2,5H31.2c-3,0 -5.2,-2 -5.2,-5z"
+            android:fillColor="#FFFFFF" />
+        <path
+            android:pathData="M26,96c0,-10 6,-14 14,-15.6L56,69.5c3.8,-2.6 8,-3.9 12.6,-3.9H92c4.6,0 8.6,1.1 12.2,3.2l11.4,6.9c8,1.3 12.4,5 12.4,12.4v3.6c0,3 -2.2,5 -5.2,5H31.2c-3,0 -5.2,-2 -5.2,-5z"
+            android:strokeColor="#CBE2D4"
+            android:strokeWidth="1"
+            android:strokeLineJoin="round"
+            android:fillColor="@android:color/transparent" />
+        <!-- windows -->
+        <path
+            android:pathData="M58,67.6L70.2,57.6c2,-1.6 4.2,-2.4 6.8,-2.4H83v12.4z"
+            android:fillColor="@color/forest" />
+        <path
+            android:pathData="M87,55.2h6.4c2.6,0 4.8,0.8 6.8,2.4L112,67.6H87z"
+            android:fillColor="@color/forest" />
+        <path
+            android:pathData="M60.6,59.6l7.6,-6.2c1.4,-1.1 2.9,-1.8 4.6,-2.1"
+            android:strokeColor="#8FC0A6"
+            android:strokeWidth="1.4"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.7" />
+        <!-- door line, handle, shine -->
+        <path
+            android:pathData="M75,70v24"
+            android:strokeColor="#B7D7C5"
+            android:strokeWidth="1.2" />
+        <path
+            android:pathData="M80,78.5h9"
+            android:strokeColor="#8FC0A6"
+            android:strokeWidth="3"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.8" />
+        <path
+            android:pathData="M26,85.5c9,-1.6 16,-2 26,-1.4"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.7" />
+        <!-- headlight -->
+        <path
+            android:pathData="M117,83a2.7,2.7 0,0 1,2.7 2.7v0a2.7,2.7 0,0 1,-2.7 2.7h-9v-5.4z"
+            android:fillColor="#F4FFF8" />
+        <!-- wheels -->
+        <path
+            android:pathData="M50,85a11.5,11.5 0,1 1,0 23,11.5 11.5,0 0,1 0,-23z"
+            android:fillColor="#123A2A" />
+        <path
+            android:pathData="M50,89.8a6.7,6.7 0,1 1,0 13.4,6.7 6.7,0 0,1 0,-13.4z"
+            android:fillColor="#D8EDE0" />
+        <path
+            android:pathData="M50,93.6a2.9,2.9 0,1 1,0 5.8,2.9 2.9,0 0,1 0,-5.8z"
+            android:fillColor="#8FBBA2" />
+        <path
+            android:pathData="M120,85a11.5,11.5 0,1 1,0 23,11.5 11.5,0 0,1 0,-23z"
+            android:fillColor="#123A2A" />
+        <path
+            android:pathData="M120,89.8a6.7,6.7 0,1 1,0 13.4,6.7 6.7,0 0,1 0,-13.4z"
+            android:fillColor="#D8EDE0" />
+        <path
+            android:pathData="M120,93.6a2.9,2.9 0,1 1,0 5.8,2.9 2.9,0 0,1 0,-5.8z"
+            android:fillColor="#8FBBA2" />
+    </group>
+
+    <!-- parking pin badge -->
+    <group>
+        <path
+            android:pathData="M115,47l13,13 13,-13z"
+            android:fillColor="@color/forest" />
+        <path
+            android:pathData="M128,10a18,18 0,1 1,0 36,18 18,0 0,1 0,-36z"
+            android:fillColor="#FFFFFF" />
+        <path
+            android:pathData="M128,12.6a15.4,15.4 0,1 1,0 30.8,15.4 15.4,0 0,1 0,-30.8z"
+            android:fillColor="@color/primary" />
+        <path
+            android:pathData="M128,12.6a15.4,15.4 0,0 1,13.3 7.7,15.4 15.4,0 0,0 -9.6,5.9c-2.8,-0.7 -4.8,-3.3 -4.8,-6.3z"
+            android:fillColor="#2E8B60" />
+        <path
+            android:pathData="M124.6,35.6v-15h5.2c2.9,0 4.9,1.8 4.9,4.4s-2,4.5 -4.9,4.5h-2.6v6.1z"
+            android:fillColor="#FFFFFF" />
+        <path
+            android:pathData="M127.2,25h2.3c1.2,0 2,0.7 2,1.8s-0.8,1.8 -2,1.8h-2.3z"
+            android:fillColor="@color/primary" />
+        <path
+            android:pathData="M118.2,17.2a3.8,3.8 0,1 1,0 7.6,3.8 3.8,0 0,1 0,-7.6z"
+            android:fillColor="#4DFFFFFF" />
+    </group>
+
+    <!-- sparkles -->
+    <path
+        android:pathData="M36,26l1.3,3.4 3.4,1.3 -3.4,1.3 -1.3,3.4 -1.3,-3.4 -3.4,-1.3 3.4,-1.3z"
+        android:fillColor="#B3FFFFFF" />
+    <path
+        android:pathData="M150,66l1,2.5 2.5,1 -2.5,1 -1,2.5 -1,-2.5 -2.5,-1 2.5,-1z"
+        android:fillColor="#8CFFFFFF" />
+</vector>

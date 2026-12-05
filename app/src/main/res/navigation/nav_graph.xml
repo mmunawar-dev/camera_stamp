@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/cameraFragment">
+
+    <fragment
+        android:name="com.gps.gpscamerastamps.ui.camera.CameraFragment"
+        android:id="@+id/cameraFragment"
+        android:label="@string/camera">
+        <action
+            android:id="@+id/action_camera_to_moreTools"
+            app:destination="@id/moreToolsFragment"
+            app:enterAnim="@anim/nav_slide_in"
+            app:exitAnim="@anim/nav_slide_out"
+            app:popEnterAnim="@anim/nav_slide_pop_in"
+            app:popExitAnim="@anim/nav_slide_pop_out" />
+        <action
+            android:id="@+id/action_camera_to_gallery"
+            app:destination="@id/galleryFragment"
+            app:enterAnim="@anim/nav_slide_in"
+            app:exitAnim="@anim/nav_slide_out" />
+    </fragment>
+
+    <fragment
+        android:name="com.gps.gpscamerastamps.ui.moretools.MoreToolsFragment"
+        android:id="@+id/moreToolsFragment"
+        android:label="@string/more_tools">
+        <action
+            android:id="@+id/action_moreTools_to_parking"
+            app:destination="@id/parkingFragment"
+            app:enterAnim="@anim/nav_slide_in"
+            app:exitAnim="@anim/nav_slide_out"
+            app:popEnterAnim="@anim/nav_slide_pop_in"
+            app:popExitAnim="@anim/nav_slide_pop_out" />
+        <action
+            android:id="@+id/action_moreTools_to_myLocation"
+            app:destination="@id/myLocationFragment"
+            app:enterAnim="@anim/nav_slide_in"
+            app:exitAnim="@anim/nav_slide_out"
+            app:popEnterAnim="@anim/nav_slide_pop_in"
+            app:popExitAnim="@anim/nav_slide_pop_out" />
+        <action
+            android:id="@+id/action_moreTools_to_tracking"
+            app:destination="@id/trackingFragment"
+            app:enterAnim="@anim/nav_slide_in"
+            app:exitAnim="@anim/nav_slide_out"
+            app:popEnterAnim="@anim/nav_slide_pop_in"
+            app:popExitAnim="@anim/nav_slide_pop_out" />
+        <action
+            android:id="@+id/action_moreTools_to_measure"
+            app:destination="@id/measureFragment"
+            app:enterAnim="@anim/nav_slide_in"
+            app:exitAnim="@anim/nav_slide_out"
+            app:popEnterAnim="@anim/nav_slide_pop_in"
+            app:popExitAnim="@anim/nav_slide_pop_out" />
+        <action
+            android:id="@+id/action_moreTools_to_editor"
+            app:destination="@id/editorFragment"
+            app:enterAnim="@anim/nav_slide_in"
+            app:exitAnim="@anim/nav_slide_out"
+            app:popEnterAnim="@anim/nav_slide_pop_in"
+            app:popExitAnim="@anim/nav_slide_pop_out" />
+    </fragment>
+
+    <fragment
+        android:name="com.gps.gpscamerastamps.ui.parking.ParkingFragment"
+        android:id="@+id/parkingFragment"
+        android:label="@string/parking_location" />
+
+    <fragment
+        android:name="com.gps.gpscamerastamps.ui.mylocation.MyLocationFragment"
+        android:id="@+id/myLocationFragment"
+        android:label="@string/my_location" />
+
+    <fragment
+        android:name="com.gps.gpscamerastamps.ui.tracking.TrackingFragment"
+        android:id="@+id/trackingFragment"
+        android:label="@string/live_tracking" />
+
+    <fragment
+        android:name="com.gps.gpscamerastamps.ui.measure.MeasureFragment"
+        android:id="@+id/measureFragment"
+        android:label="@string/measure_area" />
+
+    <fragment
+        android:name="com.gps.gpscamerastamps.ui.gallery.GalleryFragment"
+        android:id="@+id/galleryFragment"
+        android:label="@string/gallery">
+        <action
+            android:id="@+id/action_gallery_to_editor"
+            app:destination="@id/editorFragment"
+            app:enterAnim="@anim/nav_slide_in"
+            app:exitAnim="@anim/nav_slide_out"
+            app:popEnterAnim="@anim/nav_slide_pop_in"
+            app:popExitAnim="@anim/nav_slide_pop_out" />
+        <argument
+            android:name="autoPick"
+            app:argType="boolean"
+            android:defaultValue="true" />
+    </fragment>
+
+    <fragment
+        android:name="com.gps.gpscamerastamps.ui.editor.PhotoEditorFragment"
+        android:id="@+id/editorFragment"
+        android:label="@string/photo_editor">
+        <argument
+            android:name="imageUri"
+            app:argType="string" />
+    </fragment>
+</navigation>

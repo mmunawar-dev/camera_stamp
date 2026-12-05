@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Reusable feature card. Icon/title/subtitle are set in MoreToolsFragment. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/cardIconView"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_icon_box"
+        android:importantForAccessibility="no"
+        android:padding="11dp"
+        tools:src="@drawable/ic_pin" />
+
+    <TextView
+        android:id="@+id/cardTitleView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:textColor="@color/ink"
+        android:textSize="15.5sp"
+        android:textStyle="bold"
+        tools:text="@string/my_location" />
+
+    <TextView
+        android:id="@+id/cardSubtitleView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:textColor="@color/ink2"
+        android:textSize="12sp"
+        tools:text="@string/my_location_subtitle" />
+</LinearLayout>

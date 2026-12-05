@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Botanical green palette (design board) -->
+    <color name="primary">#236B4A</color>
+    <color name="primary_dark">#1E5F41</color>
+    <color name="primary_light">#2B7B55</color>
+    <color name="forest">#174B35</color>
+    <color name="sage">#83B99A</color>
+    <color name="mint">#E1EFE5</color>
+    <color name="mint_border">#D2E5D8</color>
+    <color name="bg_light">#F5F8F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#1C2921</color>
+    <color name="ink2">#65746A</color>
+    <color name="border">#DFE7E0</color>
+
+    <!-- Supporting tones -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="white_85">#D9FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_14">#24FFFFFF</color>
+    <color name="hero_start">#236B4A</color>
+    <color name="hero_mid">#2C7A56</color>
+    <color name="hero_end">#83B99A</color>
+    <color name="ripple">#1A236B4A</color>
+    <color name="map_road">#FFFFFF</color>
+    <color name="map_road_case">#E1E7DF</color>
+    <color name="map_land">#EBF1EA</color>
+    <color name="map_block">#F5F8F3</color>
+    <color name="map_park">#D8E8D5</color>
+    <color name="map_tree">#9FC79B</color>
+    <color name="map_water">#B7D0C8</color>
+    <color name="sat_a">#8FB084</color>
+    <color name="sat_b">#A2BC93</color>
+    <color name="sat_c">#B5C9A0</color>
+    <color name="sat_d">#7FA075</color>
+    <color name="sat_e">#C1D2AB</color>
+    <color name="record_red">#E2574C</color>
+    <color name="scrim">#66000000</color>
+</resources>
